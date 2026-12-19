@@ -1,0 +1,15 @@
+[submodule "lib/jade"]
+	path = lib/jade
+	url = https://github.com/S-YOU/jade.git
+[submodule "lib/cssp"]
+	path = lib/cssp
+	url = https://github.com/onepointerT/cssp.git
+[submodule "lib/md2html"]
+	path = lib/md2html
+	url = https://github.com/cyamonide/md2html.git
+[submodule "lib/mini_yaml"]
+	path = lib/mini_yaml
+	url = https://github.com/jimmiebergmann/mini-yaml.git
+[submodule "lib/litehtml"]
+	path = lib/litehtml
+	url = https://github.com/onepointerT/litehtml.git
